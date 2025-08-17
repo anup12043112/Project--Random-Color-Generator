@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Colors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="main flexBox">
+        <section class="subjectBody flexBox">
+            <div class="subject flexBox" id="subject">
+                <p id="colorCode">Test Subject</p>
+            </div>
+        </section>
+        <section class="otherFields flexBox">
+            <div class="colorBox flexBox">
+                <button class="gen" onclick="genRGB()">RGB</button>
+                <button class="gen" onclick="genHEXD()">Hexa Decimal</button>
+            </div>
+            <div class="apply flexBox">
+                <button id="applyBTN" onclick="applyColor()">Click to apply change</button>
+            </div>
+        </section>
+    </section>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
